@@ -4,9 +4,9 @@ Site de demonstração não oficial para a clínica odontológica **Dra. Sorriso
 
 > **Este site é de teste e será fechado automaticamente após 12 horas.**
 
-- **Publicação prevista (UTC):** 2026-12-26T18:02:00Z
-- **Encerramento automático (UTC):** 2026-12-27T06:02:00Z
-- **Encerramento em Brasília (UTC-3):** 27/12, às 03h02 (horário de Brasília)
+- **Publicação (UTC):** 2026-12-26T18:11:00Z (26/12, às 15h11 em Brasília)
+- **Encerramento automático (UTC):** 2026-12-27T06:12:00Z
+- **Encerramento em Brasília (UTC-3):** 27/12, às 03h12 (horário de Brasília)
 - **Endereço:** https://miguelsamorim2011-svg.github.io/demo-dra-sorriso-luciene-torres/
 
 ## Como funciona o encerramento

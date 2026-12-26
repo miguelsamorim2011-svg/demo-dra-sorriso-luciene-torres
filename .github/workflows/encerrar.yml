@@ -3,10 +3,11 @@ name: Encerrar demonstração
 on:
   schedule:
     # Execuções programadas após o prazo de 12 horas (horários em UTC).
-    # A primeira acontece logo após o vencimento; as demais são reforços.
-    - cron: '5 6 27 12 *'
-    - cron: '35 6 27 12 *'
-    - cron: '5 8 27 12 *'
+    # Publicação: 26/12 às 18h11 UTC. Encerramento: 27/12 às 06h12 UTC
+    # (03h12 em Brasília). As três execuções são reforços: 06h15, 06h45 e 08h15 UTC.
+    - cron: '15 6 27 12 *'
+    - cron: '45 6 27 12 *'
+    - cron: '15 8 27 12 *'
   workflow_dispatch:
 
 permissions:
@@ -34,7 +35,7 @@ jobs:
           EVENTO: ${{ github.event_name }}
         run: |
           AGORA=$(date -u +%s)
-          PRAZO=$(date -u -d "2026-12-27T06:02:00Z" +%s)
+          PRAZO=$(date -u -d "2026-12-27T06:12:00Z" +%s)
           if [ "$AGORA" -ge "$PRAZO" ] || [ "$EVENTO" = "workflow_dispatch" ]; then
             echo "fechar=true" >> "$GITHUB_OUTPUT"
           else
