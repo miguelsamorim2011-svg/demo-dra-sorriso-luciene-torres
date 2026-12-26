@@ -21,7 +21,7 @@ Site de demonstração não oficial para a clínica odontológica **Dra. Sorriso
 - `assets/css/style.css` — estilos
 - `assets/js/config.js` — data de encerramento e links
 - `assets/js/main.js` — contagem regressiva, menu, acordeão, horários e revelações
-- `assets/images/` — imagens ilustrativas e capa para compartilhamento
+- `assets/images/` — fotografias reais da clínica e da profissional (perfil público no Google Maps) e capa para compartilhamento
 - `_encerramento/index.html` — página exibida depois do encerramento
 - `.github/workflows/` — publicação e encerramento automático
 
@@ -29,5 +29,5 @@ Site de demonstração não oficial para a clínica odontológica **Dra. Sorriso
 
 - Dados públicos do perfil no Google Maps (endereço, telefone, nota 4,8 com 61 avaliações, horários e acessibilidade), consultados em 26/12/2026.
 - Trechos de avaliações públicas do Google Maps, com opiniões e resultados individuais que podem variar.
-- Fotografias ilustrativas de banco de imagens (Unsplash); não são fotos da clínica nem da profissional.
+- Fotografias reais obtidas do perfil público da clínica no Google Maps (fev. de 2025 e mai. de 2022), creditadas a Gabrielly Torres e Luize Torres: fachada com a placa (capa e topo), retrato da Dra. Luciene, recepção e placa da clínica. Nenhuma imagem foi gerada por IA nem obtida de banco de imagens.
 - O site é uma demonstração e não substitui uma consulta odontológica. `robots.txt` e a meta `noindex` impedem a indexação.
